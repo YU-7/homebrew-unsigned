@@ -1,8 +1,8 @@
 cask "gridea-pro" do
   arch arm: "arm64", intel: "amd64"
 
-  version "1.2.2"
-  sha256 arm:   "98f5b46348e60141940831eb9d5391d90c0f9cb08090f59ef28660bb8acf6ad0",
+  version "1.3.1"
+  sha256 arm:   "1708d457bbb0763fd6a4a7f8e55758f8b08d4ca742ffc8b71e4ca312d789ef7c",
          intel: "27a8d4a74bd6812ce0ebf1cf357db62febd351ffd823eb00d16e0ed1cccb8d33"
 
   url "https://github.com/Gridea-Pro/gridea-pro/releases/download/v#{version}/Gridea.Pro_v#{version}_macos_#{arch}.dmg"
