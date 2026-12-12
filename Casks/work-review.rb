@@ -1,8 +1,8 @@
 cask "work-review" do
   arch arm: "aarch64", intel: "x64"
 
-  version "1.1.2"
-  sha256 arm:   "ae90f177c8faf50033289f424e438e10586f11adaee9689409774e883bab8b83",
+  version "1.2.2"
+  sha256 arm:   "a71a9d4085c109db8551d74970184798e901cc5a5a4242172d8ada25cac71876",
          intel: ""
 
   url "https://github.com/wm94i/Work_Review/releases/download/v#{version}/Work_Review_#{version}_#{arch}.dmg"
